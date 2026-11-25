@@ -1,0 +1,113 @@
+.app {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.encabezado h1 {
+  margin-bottom: 4px;
+}
+
+.encabezado p {
+  margin-top: 0;
+  color: #777;
+}
+
+.aviso {
+  background-color: #d4edda;
+  color: #155724;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #c3e6cb;
+}
+
+.contenido {
+  display: flex;
+  gap: 20px;
+}
+
+.lista {
+  flex: 2;
+  background-color: white;
+  padding: 15px;
+}
+
+.detalle {
+  flex: 1;
+  background-color: white;
+  padding: 15px;
+}
+
+.filtros {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.filtros input {
+  flex: 1;
+  padding: 6px;
+}
+
+.filtros select {
+  padding: 6px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 8px;
+  border-bottom: 1px solid #ddd;
+}
+
+tbody tr {
+  cursor: pointer;
+}
+
+tbody tr:hover {
+  background-color: #f0f0f0;
+}
+
+tr.seleccionado {
+  background-color: #e0ebff;
+}
+
+.detalle h2 {
+  font-size: 20px;
+}
+
+.detalle p {
+  margin: 6px 0;
+}
+
+.detalle button {
+  margin-top: 10px;
+  padding: 8px 12px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.detalle button:disabled {
+  background-color: #999;
+  cursor: not-allowed;
+}
+
+.historial {
+  padding-left: 20px;
+}
+
+.historial li {
+  margin-bottom: 8px;
+}
+
+.historial span {
+  color: #888;
+  font-size: 13px;
+}

@@ -111,3 +111,46 @@ tr.seleccionado {
   color: #888;
   font-size: 13px;
 }
+
+/* TI003 · Mejora: pantalla adaptable a móvil (detectada por Taste e Impeccable) */
+@media (max-width: 768px) {
+  .app {
+    padding: 12px;
+  }
+
+  .contenido {
+    flex-direction: column;
+  }
+
+  .filtros {
+    flex-wrap: wrap;
+  }
+
+  .filtros input {
+    flex-basis: 100%;
+  }
+
+  .filtros select {
+    flex: 1;
+  }
+
+  .filtros input,
+  .filtros select,
+  .detalle button {
+    min-height: 44px;
+    font-size: 16px;
+  }
+
+  .detalle button {
+    width: 100%;
+  }
+
+  th,
+  td {
+    padding: 8px 6px;
+  }
+
+  td:first-child {
+    white-space: nowrap;
+  }
+}

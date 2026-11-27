@@ -1,0 +1,17 @@
+PASA   Escritorio: carga la lista con 6 tickets
+PASA   Escritorio: sin desplazamiento lateral
+PASA   Accesibilidad: buscador y filtros tienen etiqueta
+PASA   Teclado: el primer Tab llega a «Saltar a la lista»
+PASA   Teclado: Enter sobre un ticket lo abre en el detalle
+PASA   Filtro de estado «Resuelto» deja solo 1 ticket
+PASA   Botón: marca el ticket como resuelto
+PASA   Aviso: aparece el mensaje de confirmación
+PASA   Aviso: está dentro de una región que leen los lectores de pantalla
+PASA   Aviso: no empuja el contenido de la página
+PASA   Aviso: tiene animación de entrada (transición de 200 ms)
+PASA   Aviso: desaparece solo a los 3 segundos
+PASA   Móvil (390 px): sin desplazamiento lateral (ancho de la página: 390 px)
+PASA   Móvil: lista y detalle apilados
+PASA   Móvil: controles de al menos 44 px de alto
+
+15 de 15 pruebas pasan

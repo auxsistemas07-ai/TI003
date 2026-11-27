@@ -10,7 +10,7 @@
 
 .encabezado p {
   margin-top: 0;
-  color: #777;
+  color: #595959;
 }
 
 .aviso {
@@ -44,13 +44,39 @@
   margin-bottom: 15px;
 }
 
-.filtros input {
-  flex: 1;
+.filtros input,
+.filtros select {
   padding: 6px;
 }
 
-.filtros select {
-  padding: 6px;
+/* TI003 · Impeccable: etiquetas visibles en buscador y filtros */
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.campo-busqueda {
+  flex: 1;
+}
+
+/* TI003 · Impeccable: el ticket se abre también con teclado */
+.abrir-ticket {
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.abrir-ticket:focus-visible,
+.detalle button:focus-visible {
+  outline: 3px solid #0056b3;
+  outline-offset: 2px;
 }
 
 table {
@@ -88,7 +114,7 @@ tr.seleccionado {
 .detalle button {
   margin-top: 10px;
   padding: 8px 12px;
-  background-color: #007bff;
+  background-color: #0056b3;
   color: white;
   border: none;
   cursor: pointer;
@@ -108,7 +134,7 @@ tr.seleccionado {
 }
 
 .historial span {
-  color: #888;
+  color: #666;
   font-size: 13px;
 }
 
@@ -126,11 +152,11 @@ tr.seleccionado {
     flex-wrap: wrap;
   }
 
-  .filtros input {
+  .campo-busqueda {
     flex-basis: 100%;
   }
 
-  .filtros select {
+  .campo {
     flex: 1;
   }
 

@@ -52,29 +52,40 @@ function App() {
         <p>Seguimiento de solicitudes de soporte</p>
       </header>
 
-      {aviso && <div className="aviso">{aviso}</div>}
+      <div role="status" aria-live="polite">
+        {aviso && <div className="aviso">{aviso}</div>}
+      </div>
 
       <div className="contenido">
         <section className="lista">
           <div className="filtros">
-            <input
-              type="text"
-              placeholder="Buscar por título o ID"
-              value={busqueda}
-              onChange={(e) => setBusqueda(e.target.value)}
-            />
-            <select value={filtroEstado} onChange={(e) => setFiltroEstado(e.target.value)}>
-              <option>Todos</option>
-              <option>Abierto</option>
-              <option>En progreso</option>
-              <option>Resuelto</option>
-            </select>
-            <select value={filtroPrioridad} onChange={(e) => setFiltroPrioridad(e.target.value)}>
-              <option>Todas</option>
-              <option>Alta</option>
-              <option>Media</option>
-              <option>Baja</option>
-            </select>
+            <label className="campo campo-busqueda">
+              Buscar
+              <input
+                type="text"
+                placeholder="Título o ID"
+                value={busqueda}
+                onChange={(e) => setBusqueda(e.target.value)}
+              />
+            </label>
+            <label className="campo">
+              Estado
+              <select value={filtroEstado} onChange={(e) => setFiltroEstado(e.target.value)}>
+                <option>Todos</option>
+                <option>Abierto</option>
+                <option>En progreso</option>
+                <option>Resuelto</option>
+              </select>
+            </label>
+            <label className="campo">
+              Prioridad
+              <select value={filtroPrioridad} onChange={(e) => setFiltroPrioridad(e.target.value)}>
+                <option>Todas</option>
+                <option>Alta</option>
+                <option>Media</option>
+                <option>Baja</option>
+              </select>
+            </label>
           </div>
 
           <table>
@@ -94,7 +105,19 @@ function App() {
                   onClick={() => setSeleccionadoId(t.id)}
                 >
                   <td>{t.id}</td>
-                  <td>{t.titulo}</td>
+                  <td>
+                    <button
+                      type="button"
+                      className="abrir-ticket"
+                      aria-pressed={t.id === seleccionadoId}
+                      onClick={(e) => {
+                        e.stopPropagation()
+                        setSeleccionadoId(t.id)
+                      }}
+                    >
+                      {t.titulo}
+                    </button>
+                  </td>
                   <td>{t.prioridad}</td>
                   <td>{t.estado}</td>
                 </tr>

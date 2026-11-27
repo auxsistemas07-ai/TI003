@@ -71,12 +71,14 @@
 .saltar {
   position: absolute;
   left: -9999px;
+  min-height: 44px;
+  box-sizing: border-box;
+  padding: 12px 16px;
 }
 
 .saltar:focus {
   left: 20px;
   top: 10px;
-  padding: 8px 12px;
   background-color: white;
   color: #0056b3;
   outline: 3px solid #0056b3;
@@ -230,6 +232,12 @@ tr.seleccionado {
 
   .detalle button {
     width: 100%;
+  }
+
+  .abrir-ticket {
+    display: block;
+    width: 100%;
+    min-height: 44px;
   }
 
   .aviso {

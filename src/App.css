@@ -13,12 +13,33 @@
   color: #595959;
 }
 
+/* TI003 · Taste: el aviso flota abajo y ya no empuja la página */
 .aviso {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 10;
+  max-width: 360px;
   background-color: #d4edda;
   color: #155724;
-  padding: 10px;
-  margin-bottom: 15px;
+  padding: 12px 16px;
   border: 1px solid #c3e6cb;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* TI003 · Taste: enlace para saltar al contenido con teclado */
+.saltar {
+  position: absolute;
+  left: -9999px;
+}
+
+.saltar:focus {
+  left: 20px;
+  top: 10px;
+  padding: 8px 12px;
+  background-color: white;
+  color: #0056b3;
+  outline: 3px solid #0056b3;
 }
 
 .contenido {
@@ -169,6 +190,13 @@ tr.seleccionado {
 
   .detalle button {
     width: 100%;
+  }
+
+  .aviso {
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+    max-width: none;
   }
 
   th,

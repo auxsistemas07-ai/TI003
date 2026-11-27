@@ -47,6 +47,7 @@ function App() {
 
   return (
     <div className="app">
+      <a className="saltar" href="#lista">Saltar a la lista de tickets</a>
       <header className="encabezado">
         <h1>Panel de tickets</h1>
         <p>Seguimiento de solicitudes de soporte</p>
@@ -57,7 +58,7 @@ function App() {
       </div>
 
       <div className="contenido">
-        <section className="lista">
+        <section className="lista" id="lista" aria-label="Lista de tickets">
           <div className="filtros">
             <label className="campo campo-busqueda">
               Buscar

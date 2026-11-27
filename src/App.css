@@ -27,6 +27,46 @@
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 }
 
+/* TI003 · Emil Kowalski: el aviso entra suave en lugar de aparecer de golpe */
+.aviso {
+  transition:
+    opacity 200ms cubic-bezier(0.23, 1, 0.32, 1),
+    transform 200ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+@starting-style {
+  .aviso {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
+/* TI003 · Emil Kowalski: el botón responde al presionarlo */
+.detalle button {
+  transition: transform 160ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.detalle button:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+/* Con movimiento reducido: solo opacidad, sin desplazamiento ni escala */
+@media (prefers-reduced-motion: reduce) {
+  .aviso {
+    transition: opacity 200ms ease;
+  }
+
+  @starting-style {
+    .aviso {
+      transform: none;
+    }
+  }
+
+  .detalle button:active:not(:disabled) {
+    transform: none;
+  }
+}
+
 /* TI003 · Taste: enlace para saltar al contenido con teclado */
 .saltar {
   position: absolute;
